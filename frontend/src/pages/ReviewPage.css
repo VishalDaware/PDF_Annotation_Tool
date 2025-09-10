@@ -1,0 +1,118 @@
+/* ReviewPage.css */
+
+/* --- General Layout --- */
+.review-container {
+  display: flex;
+  gap: 16px;
+  height: 95vh;
+  padding: 16px;
+  background: #f9fafc; /* Light background for better contrast */
+  font-family: 'Inter', sans-serif;
+}
+
+/* --- Sidebar --- */
+.sidebar {
+  width: 30%;
+  padding: 16px;
+  overflow-y: auto;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.sidebar h6 {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #121573; /* Dark blue for headings */
+  margin-bottom: 12px;
+}
+
+.sidebar .MuiListItem-root {
+  border-radius: 8px;
+  margin-bottom: 6px;
+  transition: all 0.25s ease;
+}
+
+.sidebar .MuiListItem-root:hover {
+  background: rgba(18, 21, 115, 0.08);
+}
+
+.sidebar .Mui-selected {
+  background: rgba(18, 21, 115, 0.12) !important;
+  border-left: 4px solid #121573;
+}
+
+/* --- PDF Viewer --- */
+.pdf-viewer {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pdf-wrapper {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* Highlighted annotation boxes */
+.drawn-box {
+  position: absolute;
+  box-sizing: border-box;
+  border-radius: 4px;
+  pointer-events: none; /* Prevent blocking clicks on PDF */
+  transition: all 0.25s ease;
+}
+
+/* Default style */
+.drawn-box {
+  border: 2px solid #007bff;
+  background-color: rgba(0, 123, 255, 0.2);
+}
+
+/* Highlighted style */
+.drawn-box.highlighted {
+  border: 3px solid #ff3b30;
+  background-color: rgba(255, 59, 48, 0.25);
+}
+
+/* --- Navigation --- */
+.pdf-navigation {
+  display: flex;
+  align-items: center;
+  margin-top: 8px;
+  gap: 8px;
+}
+
+.pdf-navigation p {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #444;
+}
+
+/* --- Empty State --- */
+.empty-state {
+  text-align: center;
+  padding: 32px;
+}
+
+.empty-state h6 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #666;
+}
+
+.empty-state button {
+  margin-top: 12px;
+}
+
+/* --- Loading State --- */
+.loading-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  gap: 12px;
+}

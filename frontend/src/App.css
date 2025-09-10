@@ -1,0 +1,48 @@
+/* App Container */
+.app-container {
+  flex-direction: column;
+  height: 100vh;
+  background: #f5f7fa; /* light gray background */
+  font-family: "Inter", "Roboto", sans-serif;
+}
+
+/* Navbar */
+.app-header {
+  background: #1a237e; /* dark blue */
+  color: #fff;
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.app-logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+}
+
+.app-nav a {
+  margin-left: 20px;
+  font-size: 0.95rem;
+  color: #cfd8dc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.app-nav a:hover {
+  color: #ffcc80; /* orange accent */
+}
+
+/* Main Content */
+.app-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+

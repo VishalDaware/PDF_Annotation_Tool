@@ -1,0 +1,33 @@
+.pdf-wrapper {
+  position: relative;
+  display: inline-block;
+  background: #f4f6f8;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.drawn-box {
+  position: absolute;
+  box-sizing: border-box;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease-in-out;
+}
+
+.drawn-box:hover {
+  opacity: 0.8;
+  transform: scale(1.02);
+}
+
+.react-pdf__Page__textContent {
+  display: none !important;
+}
+
+.react-pdf__Page__annotations {
+  display: none !important;
+}
+
+.react-pdf__Page {
+  margin: 0 !important;
+  display: inline-block;
+}
